@@ -1,0 +1,1 @@
+Edit /index.html (text), /css/style.css (theme #c8102e), replace /img/* with same names, add banner.mp4 in /videos for hero video.
